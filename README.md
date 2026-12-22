@@ -12,7 +12,7 @@ Made by [folune](https://folune.de), an app for stories you chat with. It is the
 npx skills add Vik-tor-ger/chat-story-skill
 ```
 
-**Claude app:** download [`chat-story.zip`](https://folune.de/web/skill/chat-story.zip) and add it as a skill in the settings.
+**Claude app:** download [`chat-story.zip`](https://github.com/Vik-tor-ger/chat-story-skill/raw/main/chat-story.zip) and add it as a skill in the settings.
 
 **By hand:** copy `skills/chat-story` into your agent's skills folder, for Claude Code that is `~/.claude/skills/`.
 

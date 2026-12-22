@@ -12,7 +12,7 @@ Von [folune](https://folune.de), der App für Geschichten zum Chatten. Das ist d
 npx skills add Vik-tor-ger/chat-story-skill
 ```
 
-**Claude App:** [`chat-story.zip`](https://folune.de/web/skill/chat-story.zip) laden und in den Einstellungen als Skill hinzufügen.
+**Claude App:** [`chat-story.zip`](https://github.com/Vik-tor-ger/chat-story-skill/raw/main/chat-story.zip) laden und in den Einstellungen als Skill hinzufügen.
 
 **Von Hand:** Ordner `skills/chat-story` in den Skill Ordner deines Assistenten kopieren, bei Claude Code ist das `~/.claude/skills/`.
 
