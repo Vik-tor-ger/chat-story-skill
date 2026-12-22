@@ -1,6 +1,6 @@
 ---
 name: chat-story
-description: Write stories told entirely as a chat, where the reader texts with the characters. Use to develop a new idea, write a story bible or character cards, expand a draft, or check whether a chat story is gripping. For horror, crime, romance, comedy or drama, as a finished text or played live by an AI.
+description: Write stories told entirely as a chat, where the reader texts with the characters. Use to develop a new idea, write a story bible or character cards, expand a draft, check whether a chat story is gripping, or edit a transcript of an AI playing one. For horror, crime, romance, comedy or drama, as a finished text or played live by an AI.
 license: MIT
 ---
 
@@ -44,6 +44,7 @@ The reader's fixed lines stay short and plain, something almost anyone would typ
 4. **Short pitch.** Show the twist, one line per chapter and a short chat sample. For a new story, wait for a yes before writing all of it. If the user asked for the full thing right away, keep going.
 5. **Write.** For a live story, follow `references/story-bible.md` and `references/character-card.md`. For fixed text, write the chat itself and use a short version of both as your own notes.
 6. **Check.** Go through `references/checklist.md`, fix the weak spots, and tell the user honestly what is still weak.
+7. **Edit the transcript.** For a live story, once someone has played it with a real AI: follow `references/transcript-edit.md`. If the user only brings a transcript, start here.
 
 If you can save files, save the bible as one document and replace outdated passages. Never leave two versions that contradict each other.
 

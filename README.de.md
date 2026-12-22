@@ -22,6 +22,7 @@ npx skills add Vik-tor-ger/chat-story-skill
 - „Mach aus meiner Idee eine Story-Bibel für einen KI Chat.“
 - „Schreib eine Figurenkarte für meinen Bösewicht.“
 - „Ist diese Chat Story spannend? Wo würden Leser aussteigen?“
+- „Hier ist ein Chatverlauf, in dem eine KI meine Story spielt. Was lief schief?“
 
 Die Anleitung ist auf Englisch, geantwortet wird in deiner Sprache.
 
@@ -32,6 +33,7 @@ Die Anleitung ist auf Englisch, geantwortet wird in deiner Sprache.
 - baut Figuren, die man ohne Namen erkennt
 - fängt Leser auf, die quer schießen
 - prüft Entscheidungen, Logik, Enden und KI Floskeln
+- lektoriert echte Chatverläufe: findet Macken, falsche Fakten und verrutschte Stimmen und schreibt den Fix für den Prompt
 
 Nur Text. Keine Skripte, kein Konto, kein Tracking.
 
